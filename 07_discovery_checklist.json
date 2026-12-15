@@ -1,0 +1,105 @@
+{
+  "title": "Pre-OKR Discovery & Scoping Checklist (Workstream Leads)",
+  "workstream": "",
+  "lead": "",
+  "due": "",
+  "categories": [
+    "Scope & Architecture",
+    "Partner & Cross-Stream Seams",
+    "Sizing & Reliability Guardrails",
+    "OKR Readiness"
+  ],
+  "items": [
+    {
+      "id": "1",
+      "label": "Define workstream charter and explicit non-goals",
+      "sublines": [
+        "Document what your workstream owns vs. what you are explicitly deferring"
+      ],
+      "category": "Scope & Architecture",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "2",
+      "label": "Publish lightweight scoping RFC or technical spike",
+      "sublines": [
+        "Identify high-risk unknowns and validate core architectural assumptions"
+      ],
+      "category": "Scope & Architecture",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "3",
+      "label": "Map every upstream and downstream dependency",
+      "sublines": [
+        "Name a specific counterpart DRI and required interface/API contract for each"
+      ],
+      "category": "Partner & Cross-Stream Seams",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "4",
+      "label": "Surface unowned operational seams",
+      "sublines": [
+        "Flag grey areas like staging environments, migration scripts, or shared tooling",
+        "Add each one to the running log"
+      ],
+      "category": "Partner & Cross-Stream Seams",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "5",
+      "label": "Complete T-shirt sizing and critical-path staffing check",
+      "sublines": [
+        "Confirm required headcount (ICs, Staff leads, TPM) and flag skill bottlenecks"
+      ],
+      "category": "Sizing & Reliability Guardrails",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "6",
+      "label": "Establish baseline SLOs, capacity, and rollout blast radius",
+      "sublines": [
+        "Define latency/reliability budgets, peak load assumptions, and canary guardrails"
+      ],
+      "category": "Sizing & Reliability Guardrails",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "7",
+      "label": "Set the cut line",
+      "sublines": [
+        "Rank the scope and state what drops first if headcount or a partner deliverable does not land"
+      ],
+      "category": "Sizing & Reliability Guardrails",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "8",
+      "label": "Draft key results with baselines",
+      "sublines": [
+        "Give each KR a metric, a current baseline, a target, and a named owner"
+      ],
+      "category": "OKR Readiness",
+      "checked": false,
+      "evidence": ""
+    },
+    {
+      "id": "9",
+      "label": "Co-sign Partner Handshake and convert milestones into draft OKRs",
+      "sublines": [
+        "Confirm partner teams have matching deliverables in their draft plans"
+      ],
+      "category": "OKR Readiness",
+      "checked": false,
+      "evidence": ""
+    }
+  ]
+}
